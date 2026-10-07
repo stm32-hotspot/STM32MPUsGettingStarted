@@ -12,14 +12,14 @@ This content is intended for engineers who want to become familiar with the Open
 
 
 
-\-Hands-on session on Linux debugging tips
--Hands-on session on software updates for ST reference boards with Debian packages stored in the ST package repository service
--Hands-on session that explains how to flash an image to an ST reference board
--Hands-on session on how to build trusted firmware-A (TF-A), U-Boot, OP-TEE, and the Linux kernel with STM32CubeIDE
+* Hands-on session on Linux debugging tips
+* Hands-on session on software updates for ST reference boards with Debian packages stored in the ST package repository service
+* Hands-on session that explains how to flash an image to an ST reference board
+* Hands-on session on how to build trusted firmware-A (TF-A), U-Boot, OP-TEE, and the Linux kernel with STM32CubeIDE
 
 
 
-\-Hands-on sessions for Arm® Cortex®-M4 coprocessor firmware development on STM32MP1
+* Hands-on sessions for Arm® Cortex®-M4 coprocessor firmware development on STM32MP1
 Lab 1: Practice engineering debug mode with STM32CubeIDE
 Lab 2: Practice production debug mode with STM32CubeIDE
 Lab 3: Add a timer for PWM output and LED blinking
@@ -36,7 +36,7 @@ STM32MP13 Cortex-A bare-metal development workshop
 
 
 
-– Hands-on session to get started with a minimal device tree at bring-up
+* Hands-on session to get started with a minimal device tree at bring-up
 [STM32MPUs\_BringUp\_Minimal-DeviceTree](https://github.com/stm32-hotspot/STM32MPUs_BringUp_Minimal-DeviceTree)
 
 
@@ -49,12 +49,12 @@ STM32MP13 Cortex-A bare-metal development workshop
 
 
 
-\-Useful major ST web pages links for quick start
--How-to wiki pages
--Flash the Starter Package image on an ST reference board
--Overview of the OpenSTLinux delivery
+* Useful major ST web pages links for quick start
+* How-to wiki pages
+* Flash the Starter Package image on an ST reference board
+* Overview of the OpenSTLinux delivery
 
-\-Tips STM32MP2 RIF configuration
+* Tips STM32MP2 RIF configuration
 
 
 
