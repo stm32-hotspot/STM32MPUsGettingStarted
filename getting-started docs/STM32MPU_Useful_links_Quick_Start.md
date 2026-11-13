@@ -3,10 +3,46 @@ The purpose of the below page is to provide an overview the main documents about
 ## Product landing
 
 * [STM32MPU product landing ST web page](https://www.st.com/en/microcontrollers-microprocessors/stm32-arm-cortex-mpus.html)
-* [STM32MP2 campaign page](https://www.st.com/content/st_com/en/campaigns/microprocessor-stm32mp2.html)
-* [STM32MP2 flyer PDF](https://www.st.com/resource/en/flyer/flstm32mp2.pdf)
+* [STM32MP1 series ](https://www.st.com/en/microcontrollers-microprocessors/stm32mp1-series.html)
+* [STM32MP2 series ](https://www.st.com/en/microcontrollers-microprocessors/stm32mp2-series.html)
+* [STM32MP2_overview_PDF](https://www.st.com/resource/en/product_presentation/microprocessors-stm32mp2-series-overview.pdf)
+* [STM32MP2 Edge AI](https://www.st.com/content/st_com/en/campaigns/microprocessor-stm32mp2.html)
+
+Block diagrams
+
+* [https://wiki.st.com/stm32mpu/wiki/STM32MP15_microprocessor](https://wiki.st.com/stm32mpu/wiki/STM32MP15_microprocessor)
+* [https://wiki.st.com/stm32mpu/wiki/STM32MP13_microprocessor](https://wiki.st.com/stm32mpu/wiki/STM32MP13_microprocessor)
+* [https://wiki.st.com/stm32mpu/wiki/STM32MP25_microprocessors](https://wiki.st.com/stm32mpu/wiki/STM32MP25_microprocessor)
+* [https://wiki.st.com/stm32mpu/wiki/STM32MP23_microprocessor](https://wiki.st.com/stm32mpu/wiki/STM32MP23_microprocessor)
+* [https://wiki.st.com/stm32mpu/wiki/STM32MP21_microprocessor](https://wiki.st.com/stm32mpu/wiki/STM32MP21_microprocessor)
+
+
+## All Documentation 
+STM32MPU and STPMIC documentation
+(ANs, RefMan, DataSheet, ErratSheet, ST Ref Board schematic)
+
+* [https://wiki.st.com/stm32mpu/wiki/STM32MP15_resources](https://wiki.st.com/stm32mpu/wiki/STM32MP15_resources)
+* [https://wiki.st.com/stm32mpu/wiki/STM32MP13_resources](https://wiki.st.com/stm32mpu/wiki/STM32MP13_resources)
+* [https://wiki.st.com/stm32mpu/wiki/STM32MP25_resources](https://wiki.st.com/stm32mpu/wiki/STM32MP25_resourcesl)
+* [https://wiki.st.com/stm32mpu/wiki/STM32MP23_resources](https://wiki.st.com/stm32mpu/wiki/STM32MP23_resources)
+* [https://wiki.st.com/stm32mpu/wiki/STM32MP21_resources](https://wiki.st.com/stm32mpu/wiki/STM32MP21_resources)
+
 
 ## Hardware Design
+
+Getting started with Series hardware development
+
+* [AN5031 (STM32MP1)](https://www.st.com/resource/en/application_note/an5031-getting-started-with-stm32mp151-stm32mp153-and-stm32mp157-line-hardware-development-stmicroelectronics.pdf)
+* [AN5474 (STM32MP13)](https://www.st.com/resource/en/application_note/DM00697274.pdf)
+* [AN5475 Migration of applications from STM32MP15x lines to STM32MP13x](https://www.st.com/resource/en/application_note/an5475-migration-of-applications-from-stm32mp15x-lines-to-stm32mp13x-lines-microprocessor-stmicroelectronics.pdf)
+* [AN5489 (STM32MP23/25)](https://www.st.com/resource/en/application_note/an5489-getting-started-with-stm32mp2325xx-mpus-hardware-development-stmicroelectronics.pdf)
+* [AN6055 (STM32MP21)](https://www.st.com/resource/en/application_note/an6055-getting-started-with-stm32mp21x-mpu-hardware-development-stmicroelectronics.pdf)
+
+
+
+
+
+
 
 MP1 and MP2 DDR routing guide line layout example examples
 * [STM32MP157 CAD resources](https://www.st.com/en/microcontrollers-microprocessors/stm32mp157.html)
@@ -22,6 +58,11 @@ MP1 and MP2 DDR routing guide line layout example examples
 * [Which package better suits your needs](https://wiki.st.com/stm32mpu/wiki/Which_Package_better_suits_your_needs)
 * [OpenSTLinux expansion packages](https://wiki.st.com/stm32mpu/wiki/Category:OpenSTLinux_expansion_packages)
 * [STM32 MPU OpenSTLinux expansion packages](https://www.st.com/en/embedded-software/stm32-mpu-openstlinux-expansion-packages.html)
+* [OpenSTlinux distribution sources – ST guithub](https://github.com/STMicroelectronics/STM32MPU_EmbSW_Overall_Offer
+)
+* [OpenSTlinux distribution - Yocto tag](https://github.com/STMicroelectronics/oe-manifest)
+
+
 
 ## Getting started
 
@@ -69,6 +110,9 @@ MP1 and MP2 DDR routing guide line layout example examples
 * Online support at [my.st.com](http://my.st.com/)
 * [https://ols.st.com/s/](https://ols.st.com/s/)
 * [https://www.st.com/content/st\_com/en/support/support-home.html](https://www.st.com/content/st_com/en/support/support-home.html)
+* [ST Community](https://community.st.com/)
+* [ST Community MPU Knowledge articles](https://community.st.com/stm32-mpus-61)
+* [ST Community STM32 SideKick AI](https://www.st.com/content/st_com/en/about/ai-at-st/stm32-sidekick.html)
 * [10 year longevity](https://www.st.com/content/st_com/en/about/quality-and-reliability/product-longevity.html)
 
 # 2 STM32MPU Useful Links by topic
@@ -87,13 +131,15 @@ MP1 and MP2 DDR routing guide line layout example examples
 
 ### STM32CubeIDE Documentation
 
-* UM2553 — STM32CubeIDE quick start guide
-* UM2906 — STM32CubeIDE user manual
-* UM1718 — STM32CubeMx user manual
+* [UM2553 — STM32CubeIDE quick start guide](https://www.st.com/resource/en/user_manual/um2553-stm32cubeide-quick-start-guide-stmicroelectronics.pdf)
+* [UM2906 — STM32CubeIDE user manual](https://www.st.com/resource/en/user_manual/um2609-stm32cubeide-user-guide-stmicroelectronics.pdf)
+* [UM1718 — STM32CubeMx user manual](https://www.st.com/resource/en/user_manual/um1718-stm32cubemx-for-stm32-configuration-and-initialization-c-code-generation-stmicroelectronics.pdf)
+
 
 ### STM32CubeProgrammer and Programming Tools
 
-* [STM32CubeProgrammer](https://wiki.st.com/stm32mpu/wiki/STM32CubeProgrammer)
+* Programming tool for development
+[STM32CubeProgrammer](https://wiki.st.com/stm32mpu/wiki/STM32CubeProgrammer)
 
 * Open source programming tools using FastBoot  
 [STM32PRG-TOOLBOX-DFU](https://github.com/STMicroelectronics/STM32PRG-TOOLBOX-DFU)  
@@ -147,11 +193,19 @@ MP1 and MP2 DDR routing guide line layout example examples
 * [OpenBMC](https://openbmc.org/)
 * [STMicroelectronics openbmc-stm32mpu](https://github.com/STMicroelectronics/openbmc-stm32mpu)
 
+#### OpenBMC
+* [https://openbmc.org/](https://openbmc.org/)
+* [https://github.com/STMicroelectronics/openbmc-stm32mpu](https://github.com/STMicroelectronics/openbmc-stm32mpu)
+
+
+
 ### Firmware Update and Security partners
 
 #### Firmware update
 
 * [Pengutronix partner page](https://www.st.com/content/st_com/en/partner/partner-program/partnerpage/Pengutronix.html)
+* [Foundries_io partner page](https://www.st.com/content/st_com/en/partner/partner-program/partnerpage/Foundries_io.html)
+
 
 #### Security
 
@@ -160,6 +214,26 @@ MP1 and MP2 DDR routing guide line layout example examples
 * [ProvenRun partner page](https://www.st.com/content/st_com/en/partner/partner-program/partnerpage/ProvenRun.html)  
 
 [Whitepaper: Building trust, the journey towards security with open source STM32 MPU solutions](https://www.st.com/content/ccc/resource/premium_content/document/group0/23/dc/e0/ff/03/1b/46/6d/Whitepaper_Building-trust-the-journey-towards-security-with-open-source-STM32-MPU-solutions/files/whitepaper-open-source-stm32-mpu-solutions.pdf/_jcr_content/translations/en.whitepaper-open-source-stm32-mpu-solutions.pdf)
+
+#### Programming tool
+
+* [Secure Gang Programmer for STM32 MPUs (Elprotronic partner)](https://www.st.com/en/partner-products-and-services/gang-flasher.html)
+* [Segger STM32MP257D_A35_0](https://www.segger.com/supported-devices/st/stm32mp2/stm32mp257d_a35_0/)
+* [Segger STM32MP253C_A35_0](https://www.segger.cn/supported-devices/st/stm32mp2/stm32mp253c_a35_0/)
+* [IAR](https://www.st.com/content/st_com/en/partner/partner-program/partnerpage/iar.html)
+
+
+#### Zéphyr on STM32MPU
+
+* [https://docs.zephyrproject.org/latest/boards/st/index.html](https://docs.zephyrproject.org/latest/boards/st/index.htmll)
+* [STM32MP13 ( on cortex-A)](https://docs.zephyrproject.org/latest/boards/st/stm32mp135f_dk/doc/index.html)
+* [SMT32MP15 ( on cortex-M)](https://docs.zephyrproject.org/latest/boards/st/stm32mp157c_dk2/doc/stm32mp157_dk2.html)
+* [SMT32MP257F_DK](https://docs.zephyrproject.org/latest/boards/st/stm32mp257f_dk/doc/index.html)
+* [SMT32MP257F_EV1](https://docs.zephyrproject.org/latest/boards/st/stm32mp257f_ev1/doc/index.html)
+
+
+#### SOM partners
+* [STM32MPU SOM partners document](https://stmicroelectronics.sharepoint.com/sites/STM32MPUCommunication/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FSTM32MPUCommunication%2FShared%20Documents%2FSTM32MPU%20Ecosystem%2FPartner%5FSOM%5FPremium%5Fpublic%2Epdf&parent=%2Fsites%2FSTM32MPUCommunication%2FShared%20Documents%2FSTM32MPU%20Ecosystem)
 
 
 # 3 OpenSTLinux Wiki articles
@@ -322,22 +396,16 @@ The purpose of this section is to provide the software wiki articles by topic. S
 * [https://wiki.st.com/stm32mpu/wiki/Getting\_started/STM32MP2\_boards/STM32MP257x-DK/Develop\_on\_Arm\_Cortex-M33/Modify,\_rebuild\_and\_reload\_the\_firmware](https://wiki.st.com/stm32mpu/wiki/Getting_started/STM32MP2_boards/STM32MP257x-DK/Develop_on_Arm_Cortex-M33/Modify,_rebuild_and_reload_the_firmware) *(debug non secure project with STM32CubeIDE)*  
 * [https://wiki.st.com/stm32mpu/wiki/How\_to\_build\_and\_debug\_secure\_project\_on\_Cortex-M33\_coprocessor\_in\_STM32CubeIDE](https://wiki.st.com/stm32mpu/wiki/How_to_build_and_debug_secure_project_on_Cortex-M33_coprocessor_in_STM32CubeIDE) *(debug secure project with STM32CubeIDE)*  
 
-About this above link, clarification :    
-  
-the debug uses __2 different configurations__: one to Load binary with __Run configuration__ then Debug project with __Debug configuration__.  
-  
-Also, replace device trees  from STM3232CubeMP2 Utilities directory with __external device trees__    
-and add __trusted-firmware-M__  to project with import of STM32CubeIDE project.  
+About this above link, clarification :     
+the debug uses __2 different configurations__: one to load binary with __Run configuration__ then debug project with __Debug configuration__.  
+also to build STM32CubeIde secure project, note that is needed update device trees  from STM3232CubeMP2 (Utilities directory) with __external device trees__ of the OpenSTLinux release
+and also needed to add __trusted-firmware-M__  to project with import of STM32CubeIDE project.  
 
 
   
 __Note : To develop and debug m33 firmware__     
-  
 generate project from STM32CubeMx or start from STM32CubeMP2 example and add/merge the modification from STM32CubeMx project. 
-
 Testing can be done on ST boards or then on custom board   
-
-
 For the RIF can try start to test with "RIF Open" OPTEE configuration as in image FlashLayout_sdcard_stm32mp257f-dk-optee.tsv from example  
  [https://wiki.st.com/stm32mpu/wiki/Getting\_started/STM32MP2\_boards/STM32MP257x-DK/Develop\_on\_Arm\_Cortex-M33/Modify,\_rebuild\_and\_reload\_the\_firmware](https://wiki.st.com/stm32mpu/wiki/Getting_started/STM32MP2_boards/STM32MP257x-DK/Develop_on_Arm_Cortex-M33/Modify,_rebuild_and_reload_the_firmware)  
 (be careful some peripheral may already be assigned to A35 in examples)  
@@ -357,7 +425,8 @@ Some help to debug rif configuration for m33 firmware in
 
 #### STM32CubeIDE wiki articles and user manual
 
-* [https://wiki.st.com/stm32mpu/wiki/How\_to\_get\_started\_with\_STM32CubeIDE\_from\_scratch](https://wiki.st.com/stm32mpu/wiki/How_to_get_started_with_STM32CubeIDE_from_scratch)
+* [https://wiki.st.com/stm32mpu/wiki/STM32CubeIDE](https://wiki.st.com/stm32mpu/wiki/STM32CubeIDE)
+[https://wiki.st.com/stm32mpu/wiki/Category:STM32CubeIDE](https://wiki.st.com/stm32mpu/wiki/Category:STM32CubeIDE)
 * [st.com/resource/en/user\_manual/um2609-stm32cubeide-user-guide-stmicroelectronics.pdf](https://www.st.com/resource/en/user_manual/um2609-stm32cubeide-user-guide-stmicroelectronics.pdf)
 
 #### Yocto application wiki articles
