@@ -5,7 +5,7 @@ The purpose of the below page is to provide an overview the main documents about
 * [STM32MPU product landing ST web page](https://www.st.com/en/microcontrollers-microprocessors/stm32-arm-cortex-mpus.html)
 * [STM32MP1 series ](https://www.st.com/en/microcontrollers-microprocessors/stm32mp1-series.html)
 * [STM32MP2 series ](https://www.st.com/en/microcontrollers-microprocessors/stm32mp2-series.html)
-* [STM32MP2_overview_PDF](https://www.st.com/resource/en/product_presentation/microprocessors-stm32mp2-series-overview.pdf)
+* [STM32MP2_overview_PDF](https://in.element14.com/site/binaries/content/assets/common/product-family-documents/st-stm32h573i-dk/st-stm32h573i-dk-presentation-2.pdf?ICID=I-FP-EMB-DKHQ-ST-STM32H573I-DK-PVTR)
 * [STM32MP2 Edge AI](https://www.st.com/content/st_com/en/campaigns/microprocessor-stm32mp2.html)
 
 Block diagrams
@@ -179,24 +179,35 @@ MP1 and MP2 DDR routing guide line layout example examples
 
   * [Partner page](https://www.st.com/content/st_com/en/partner/partner-program/partnerpage/Witekio.html)
 
-###  Buildroot and OpenWrt
+###  Distributions
+
+#### Yocto-OpenSTLinux
+* [Category:Yocto-based_OpenSTLinux_embedded_software](https://wiki.st.com/stm32mpu/wiki/Category:Yocto-based_OpenSTLinux_embedded_software)
+
+
+#### Bare metal - RTOS 
+* [Category:Bare_metal_-_RTOS_embedded_software](https://wiki.st.com/stm32mpu/wiki/Category:Bare_metal_-_RTOS_embedded_software)
+
+#### Android 
+* [Category:Android-based_OpenSTDroid_embedded_software](https://wiki.st.com/stm32mpu/wiki/Category:Android-based_OpenSTDroid_embedded_software
+)
 
 #### Buildroot
-
+* [Category:Buildroot-based_Linux_embedded_software](https://wiki.st.com/stm32mpu/wiki/Category:Buildroot-based_Linux_embedded_software
+)
 * [Bootlin blog: updated Buildroot support for STM32MPU platforms](https://bootlin.com/blog/updated-buildroot-support-for-stm32mpu-platforms-st-bsp-v6-1/)
 * [Bootlin Git repository](https://github.com/bootlin/buildroot-external-st/tree/st/2024.02.9)
+
 
 #### OpenWrt
 
 * [Category: OpenWrt-based Linux embedded software](https://wiki.st.com/stm32mpu/wiki/Category:OpenWrt-based_Linux_embedded_software)
 * [Bootlin OpenWrt tag](https://bootlin.com/blog/tag/openwrt/)
-* [OpenBMC](https://openbmc.org/)
-* [STMicroelectronics openbmc-stm32mpu](https://github.com/STMicroelectronics/openbmc-stm32mpu)
+
 
 #### OpenBMC
 * [https://openbmc.org/](https://openbmc.org/)
-* [https://github.com/STMicroelectronics/openbmc-stm32mpu](https://github.com/STMicroelectronics/openbmc-stm32mpu)
-
+* [STMicroelectronics openbmc-stm32mpu github](https://github.com/STMicroelectronics/openbmc-stm32mpu)
 
 
 ### Firmware Update and Security partners
@@ -236,8 +247,55 @@ MP1 and MP2 DDR routing guide line layout example examples
 * [STM32MPU SOM partners document](https://stmicroelectronics.sharepoint.com/sites/STM32MPUCommunication/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FSTM32MPUCommunication%2FShared%20Documents%2FSTM32MPU%20Ecosystem%2FPartner%5FSOM%5FPremium%5Fpublic%2Epdf&parent=%2Fsites%2FSTM32MPUCommunication%2FShared%20Documents%2FSTM32MPU%20Ecosystem)
 
 
+#### Demos
+**cyber resilience**
+* [Cyber Resilience demo](https://www.youtube.com/watch?v=tYlun7mkvDA)
+
+ **graphics**
+* [Graphics  touchgfx demo (only bare metal)](https://wiki.st.com/stm32mpu/wiki/How_to_install_X-TouchGFX_MPU_Addon)
+* [Graphics LVGL](https://lvgl.io/)
+* [Graphics LVGL blog](https://blog.st.com/lvgl/)
+* [Graphics LVGL bare metal demo](https://github.com/lvgl/lv_port_stm32mp135f_disco_bm
+)
+* [Graphics LVGL linux demo](https://wiki.st.com/stm32mpu/wiki/How_to_build_LVGL_applications_using_STM32CubeIDE
+)  
+
+
+ **video processing**
+* [mjpeg hw decode touch gfx demo](https://youtu.be/hBLhz76p4-I?t=74
+)  
+demo example on bare metal and H7, can be done also for stm32mp13 bare metal  
+
+mjpeg hw decode available and can be enough for your product  
+if you really need H264 for your product and for low resolution,  you may not need H264 hw acceleration  
+if you need H264 hw decode (for bigger resolution)  then only STM32MP2 with linux supports it  
+MP25 (hw video decode, hw video encode)  
+MP23 (slower GPU, hw video decode, no hw video encode)  
+MP21 (no GPU, no hw video decode, no hw video encode)
+
+ **camera**
+
+* [Camera How_to_use_one_or_multiple_multi-stream_MIPI_CSI_cameras](https://wiki.st.com/stm32mpu/wiki/How_to_use_one_or_multiple_multi-stream_MIPI_CSI_cameras
+) 
+
+ **web browser**
+*  chromium demo meta-st-x-linux-chromium (ongoing, github access on demand)
+
+**Qt**
+* [Qt application wiki](https://wiki.st.com/stm32mpu/wiki/Category:X-LINUX-QT_expansion_package
+)  
+[Qt application X-Linux-QT](https://www.st.com/en/embedded-software/x-linux-qt.html
+)
+
+**AI**
+* [AI_expansion_package wiki](https://wiki.st.com/stm32mpu/wiki/Category:X-LINUX-AI_expansion_package
+)  
+[AI_expansion_package](https://www.st.com/en/embedded-software/x-linux-ai.html
+)
+
+
 # 3 OpenSTLinux Wiki articles
-The purpose of this section is to provide the software wiki articles by topic. Sometime, on the wiki server article are not visible at frist glace
+The purpose of this section is to provide the software wiki articles by topic. Sometimes, on the wiki server article are not visible at first glance
 * [OpenSTLinux distribution](https://wiki.st.com/stm32mpu/wiki/OpenSTLinux_distribution)
 * [Which STM32MPU Embedded Software Package better suits your needs](https://wiki.st.com/stm32mpu/wiki/Which_STM32MPU_Embedded_Software_Package_better_suits_your_needs)
 * [STM32MP25 Evaluation boards - Starter Package](https://wiki.st.com/stm32mpu/wiki/STM32MP25_Evaluation_boards_-_Starter_Package)
@@ -324,11 +382,16 @@ The purpose of this section is to provide the software wiki articles by topic. S
 * [STM32 MPU OpenSTLinux release note - v6.2.0](https://wiki.st.com/stm32mpu/wiki/STM32_MPU_OpenSTLinux_release_note_-_v6.2.0)
 * [STM32\_MPU\_ROM\_code\_overview](https://wiki.st.com/stm32mpu/wiki/STM32_MPU_ROM_code_overview)
 * [MCU\_Boot\_Overview](https://wiki.st.com/stm32mpu/wiki/MCUboot_overview)
+* [STM32MP21 peripherals overview for M33-TD flavor](https://wiki.st.com/stm32mpu/wiki/STM32MP21_peripherals_overview_for_M33-TD_flavor)
+* [STM32MP23 peripherals overview for M33-TD flavor](https://wiki.st.com/stm32mpu/wiki/STM32MP23_peripherals_overview_for_M33-TD_flavor)
 * [STM32MP25 peripherals overview for M33-TD flavor](https://wiki.st.com/stm32mpu/wiki/STM32MP25_peripherals_overview_for_M33-TD_flavor)
 * [The impact of moving M33 example from A35-TD to M33-TD](https://wiki.st.com/stm32mpu/wiki/The_impact_of_moving_M33_example_from_A35-TD_to_M33-TD)
+* [How_to_migrate_STM32CubeMPU_examples_from_A35-TD_flavor_to_M33-TD_flavor](https://wiki.st.com/stm32mpu/wiki/How_to_migrate_STM32CubeMPU_examples_from_A35-TD_flavor_to_M33-TD_flavor)  
 * [How to create an M33-TD boot project using STM32CubeIDE](https://wiki.st.com/stm32mpu/wiki/How_to_create_an_M33-TD_boot_project_using_STM32CubeIDE)
-* [How\_to\_import,\_build\_and\_debug\_STM32CubeMP2\_StarterAppM33TD\_demonstration\_in\_STM32CubeIDE](https://wiki.st.com/stm32mpu/wiki/How_to_import,_build_and_debug_STM32CubeMP2_StarterAppM33TD_demonstration_in_STM32CubeIDE)
-* [https://wiki.st.com/stm32mpu/wiki/How\_to\_port\_StarterAppM33TD\_demonstration\_to\_a\_new\_board](https://wiki.st.com/stm32mpu/wiki/How_to_port_StarterAppM33TD_demonstration_to_a_new_board)
+* [How\_to\_import,\_build\_and\_debug\_STM32CubeMP2\_StarterAppM33TD\_demonstration\_in\_STM32CubeIDE](https://wiki.st.com/stm32mpu/wiki/How_to_import,_build_and_debug_STM32CubeMP2_StarterAppM33TD_demonstration_in_STM32CubeIDE)  
+*https://github.com/stm32-hotspot/STM32MPUs-LinuxMachine-SDK-Setup/tree/main/starter_app_m33td_projects
+https://github.com/stm32-hotspot/STM32MPUs-LinuxMachine-SDK-Setup/tree/main/cubemx_m33td_non_secure_app_project*
+* [How\_to\_port\_StarterAppM33TD\_demonstration\_to\_a\_new\_board](https://wiki.st.com/stm32mpu/wiki/How_to_port_StarterAppM33TD_demonstration_to_a_new_board)
 * [How to build STM32CubeMPU package for M33-TD flavor with different boot storage profiles](https://wiki.st.com/stm32mpu/wiki/How_to_build_STM32CubeMPU_package_for_M33-TD_flavor_with_different_boot_storage_profiles)
 * [STM32CubeMP2 Package](https://wiki.st.com/stm32mpu/wiki/STM32CubeMP2_Package)
 
@@ -370,6 +433,8 @@ The purpose of this section is to provide the software wiki articles by topic. S
 * [STM32MP2\_ROM\_code\_resource\_isolation](https://wiki.st.com/stm32mpu/wiki/STM32MP2_ROM_code_resource_isolation)
 * [How to enable secure boot on STM32 MPU](https://wiki.st.com/stm32mpu/wiki/How_to_enable_secure_boot_on_STM32_MPU)
 * [External\_device\_tree\_Introduction\_to\_external\_device\_tree\_component](https://wiki.st.com/stm32mpu/wiki/External_device_tree#Introduction_to_external_device_tree_component)
+* [How_to_use_LTDC_layers_from_CM33_and_CA35_simultaneously](https://wiki.st.com/stm32mpu/wiki/How_to_use_LTDC_layers_from_CM33_and_CA35_simultaneously)
+
 
 ### Develop and debug A35
 
